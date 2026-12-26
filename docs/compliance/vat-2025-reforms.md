@@ -17,12 +17,12 @@ The Bahamas now operates a four-category VAT system: Standard (10%), Reduced (5%
 | Rate | Application |
 |------|-------------|
 | **10%** Standard | Default rate for most goods and services |
-| **5%** Reduced | Hygiene products and medications at licensed food stores (narrow scope) |
-| **0%** Zero-Rated | Exports, international transport, and Third Schedule unprepared food sold by retailers that do **not** qualify as licensed food stores |
-| **Exempt** | Unprepared food at licensed food stores (from 1 Apr 2026), financial services, residential rent, education, healthcare |
+| **5%** Reduced | Items listed by tariff code in the Fourth Schedule (see below for dates and sellers) |
+| **0%** Zero-Rated | First Schedule supplies only (for example exports of goods, and international transport) |
+| **Exempt** | Listed food sold unprepared by a food store (from 1 Apr 2026); certain financial services; residential rent; tuition-funded education in a course of study prescribed by regulations; medical services supplied by a public health care facility to a public patient |
 
 :::info April 2026 Update
-From 1 Apr 2026, unprepared food at licensed food stores moved to **Exempt** status. See [April 2026 Food Exemption Transition](#april-2026-food-exemption-transition) below.
+From 1 Apr 2026, food listed in Part III and sold unprepared by food stores moved to **Exempt** status. See [April 2026 Food Exemption Transition](#april-2026-food-exemption-transition) below.
 :::
 
 ### Construction VAT Restrictions
@@ -61,32 +61,30 @@ To claim a VAT refund, at least 50% of your taxable supplies must be zero-rated.
 
 Access at **Compliance > Refund Eligibility**.
 
-### Food Store Qualification (1 Apr 2025)
+### Food Store Definition (1 Apr 2025)
 
-Food stores have specific VAT treatment. The operative definition is the [VAT (Amendment) (No. 2) Act, 2025](https://laws.bahamas.gov.bs/), s. 2(a) (in operation 1 July 2025), which defines "food store" in three limbs - **a business qualifies if it meets any of the following**:
+Food stores have specific VAT treatment. The operative definition is the [VAT (Amendment) (No. 2) Act, 2025](https://laws.bahamas.gov.bs/), s. 2(a) (in operation 1 July 2025), which defines "food store" in four routes - **a business qualifies if it meets any of the following**:
 
 1. At least **10%** of the **prior year's** turnover under its business licence is from the sale of unprepared food for human consumption;
 2. It is **new in the year** (no prior year's turnover) and at least 10% of its **estimated** turnover for the year is from the sale of unprepared food; or
-3. It is **licensed to operate as a pharmacy** (no turnover threshold applies to this limb).
+3. It is **licensed to operate as a pharmacy** (no turnover threshold applies to this limb); or
+4. It meets any other description **prescribed by the Comptroller**.
 
 The gazetted text lists the limbs as alternatives - any one qualifies. In practice, qualification also relies on proper product categorization and accurate record-keeping so the unprepared-food turnover can be evidenced.
 
-**Qualify at:**
-- Navigate to **Admin > Vendor Qualification**
-- Upload license documentation
-- Maintain qualification status
+CoralLedger Comply lets you record whether the business meets the food store definition. Keep the evidence for how you reached the answer.
 
 ### April 2026 Food Exemption Transition {#april-2026-food-exemption-transition}
 
-Effective **1 Apr 2026**, unprepared food at licensed food stores moved to **VAT Exempt** status. This is distinct from both the 5% reduced rate and zero-rating.
+Effective **1 Apr 2026**, food listed in Part III sold unprepared by a food store moved to **VAT Exempt** status. This is distinct from both the 5% reduced rate and zero-rating.
 
 **What Changed:**
-- Unprepared food (bread, rice, flour, fresh produce, etc.) is no longer taxable at 5% - it is now Exempt
-- The 5% reduced rate now applies only to the narrow category of hygiene products and medications at licensed food stores
+- Food listed in Part III of the Second Schedule (for example fresh produce, flour, and rice) and sold unprepared by a food store is Exempt from 1 Apr 2026. Any other food, and food from any other seller, remains at the standard rate.
+- The 5% reduced rate now applies to items listed by tariff code in the Fourth Schedule, from any seller
 - Exempt supplies carry **no input tax credit** for the supplier, unlike zero-rated supplies
 
 **Seller-Axis Clarification:**
-The same Third Schedule items are **Zero-Rated** when sold by retailers that do **not** qualify as licensed food stores, but **Exempt** when sold by licensed food stores from 1 Apr 2026. The category turns on seller qualification, not on a different item list.
+From 1 April 2026, food listed in Part III of the Second Schedule is **Exempt when sold unprepared by a food store. Sold by any other seller, the same items are charged at the standard rate of 10%.** No food sold within The Bahamas is zero-rated; zero-rating comes only from the First Schedule.
 
 **Exempt vs Zero-Rated - Why It Matters:**
 
@@ -155,10 +153,10 @@ CoralLedger Comply includes dedicated dashboards for each 2025 reform:
 
 ### Important Dates
 
-- **1 Apr 2025** - Food store qualification rules effective
-- **1 Jul 2025** - Four-category VAT framework fully effective
-- **1 Sep 2025** - 5% reduced rate narrows to hygiene products and medications at licensed food stores
-- **1 Apr 2026** - Unprepared food at licensed food stores moves to VAT Exempt; 5% rate narrows to hygiene/medication only (see [Rate Transition Handling](/docs/compliance/rate-transitions))
+- **1 Apr 2025** - Food store definition effective
+- **1 Jul 2025** - Four-category VAT framework fully effective; chewing gum, boiled sweets and sodas return to 10%
+- **1 Sep 2025** - 5% reduced rate starts for listed items sold in food stores
+- **1 Apr 2026** - Listed food sold unprepared by food stores moves to VAT Exempt; the 5% rate applies from any seller (see [Rate Transition Handling](/docs/compliance/rate-transitions))
 
 ## Need Help?
 

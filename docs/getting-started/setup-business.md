@@ -8,7 +8,7 @@ description: The three account types in CoralLedger Comply and the two surfaces 
 
 Comply captures business information on two distinct surfaces, depending on where you are in the lifecycle:
 
-- **During registration** - Step 3 of the [4-step registration wizard](/docs/getting-started/create-account#step-3-business-information) is where most users capture their business details. It's a rich form covering industry, turnover, and (where applicable) the food-store qualification block.
+- **During registration** - Step 3 of the [4-step registration wizard](/docs/getting-started/create-account#step-3-business-information) is where most users capture their business details. It's a rich form covering industry, turnover, and (where applicable) the food-store definition block.
 - **Recovering when no business is associated** - if your account is somehow left without a business context (rare - usually only after an invitation chain breaks), Comply routes you to a thin recovery page at `/account/business-setup` that captures the minimum needed to get you back to a working dashboard.
 
 This page covers both surfaces and the three account types you can choose between.
@@ -37,13 +37,13 @@ This is the canonical place to capture business details. The fields you see depe
 - **Industry** - required, 15 categories. Drives some categorisation defaults later
 - **Estimated Annual Turnover** - required, 5 ranges. Auto-computes your filing frequency (**Monthly** for $5M+ annual turnover, **Quarterly** otherwise)
 
-**If your industry is food-related**, an additional food-store qualification block appears:
+**If your industry is food-related**, an additional food-store definition block appears:
 
 - **Do you sell unprepared food?**
 - **Do you hold a pharmacy licence?**
 - **What percentage of your turnover is food-related?**
 
-These answers determine whether your business qualifies for the **5% Reduced rate** on hygiene / medical / breadbasket items at licensed food stores, and whether the rate-fallback rules apply (see [VAT Rates Reference](/docs/reference/vat-rates) for the engine behaviour).
+These answers determine whether your business meets the food store definition, which decides the treatment of its food sales and which listed hygiene and medical items took the **5% Reduced rate** before 1 April 2026, and whether the rate-fallback rules apply (see [VAT Rates Reference](/docs/reference/vat-rates) for the engine behaviour).
 
 ### Accounting Firm - additional fields
 
@@ -72,7 +72,7 @@ If you log in and your account does not have a current business context, Comply 
 
 The recovery page is intentionally thin compared to Step 3 of registration. You choose between:
 
-- **Create New Business** - captures only **Business Name**, **TIN**, and **VAT Number** (optional). Industry, turnover, and food-store qualifications can be filled in later under **Settings > Business**.
+- **Create New Business** - captures only **Business Name**, **TIN**, and **VAT Number** (optional). Industry, turnover, and food-store details can be filled in later under **Settings > Business**.
 - **Join Existing** - captures only the **Invitation Code**.
 
 After submission, you arrive at the appropriate dashboard for the resolved business.

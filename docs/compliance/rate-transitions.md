@@ -17,7 +17,7 @@ A rate transition occurs when a category of goods or services moves from one VAT
 | Item Category | Before 1 Apr 2026 | From 1 Apr 2026 |
 |---------------|----------------------|--------------------|
 | Unprepared / raw food | 10% Standard or 5% Reduced | Exempt |
-| Essential grocery staples (breadbasket) | 5% Reduced | Exempt |
+| Listed food sold unprepared by a food store | 5% Reduced (until 31 Mar 2026) | Exempt |
 | Prepared food / restaurant meals | 10% Standard | 10% Standard (unchanged) |
 | Other retail goods | 10% Standard | 10% Standard (unchanged) |
 

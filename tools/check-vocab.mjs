@@ -35,6 +35,14 @@ const bannedPatterns = [
   { re: /\bauto[- ]?(?:detect|detects|detected|detection|fix|fixes|fixed|categoriz\w+|categoris\w+)\b/gi, label: "'auto-detect/auto-fix/auto-categorize'" },
   { re: /\bclassifies every\b/gi, label: "'classifies every'" },
   // Class 2 — lodgement misstatements (platform-as-filer)
+  // Class 3 — superseded VAT food wording (ruled out in Cass #642 copy sheets, Dec 2026).
+  // "Licensed food store", "qualification", "Third Schedule" (for food) and "breadbasket"
+  // describe a repealed regime; food sold domestically is never zero-rated.
+  { re: /\blicensed food stores?\b/gi, label: "'licensed food store'" },
+  { re: /\bfood[- ]store qualification\b/gi, label: "'food store qualification'" },
+  { re: /\bbreadbasket\b/gi, label: "'breadbasket'" },
+  { re: /\bthird schedule\b/gi, label: "'Third Schedule'" },
+  { re: /\bunprocessed\b/gi, label: "'unprocessed' (use 'unprepared')" },
   { re: /\bsubmitted on your behalf\b/gi, label: "'submitted on your behalf'" },
   { re: /\bDIR has accepted\b/gi, label: "'DIR has accepted'" },
   { re: /\bautomatically files?\b/gi, label: "'automatically file(s)'" },
@@ -62,6 +70,18 @@ const globalNegations = [
 // Add entries ONLY for claims that are TRUE of the product; never to silence a real
 // overclaim (fix the copy instead).
 const allowlist = [
+  {
+    fileSuffix: "docs/compliance/compliance-score.mdx",
+    pattern: /unprocessed gaps/i,
+    reason:
+      "'unprocessed' here means data-processing gaps in a period, not food copy (#237 gate)",
+  },
+  {
+    fileSuffix: "docs/vat-returns/index.md",
+    pattern: /Food \(licensed food stores only\)/i,
+    reason:
+      "quotes the current product dropdown label verbatim so users can recognise it in the UI; label correction is tracked in coralledgercomply#5675, docs cannot rename product UI",
+  },
   // VR-STATE-001: credit/zero returns genuinely auto-advance Lodged → Lodged & Paid, and
   // cumulative payment genuinely triggers the final transition — a TRUE deterministic
   // state-machine behavior (Comply VATReturns state machine), same class as the Comply
@@ -152,6 +172,9 @@ if (process.argv.includes("--self-test")) {
     { name: "said not flagged", input: "The Comptroller said the period is monthly.", shouldFlag: false },
     { name: "code fence stripped", input: "Event constant:\n```\nAI_INSIGHTS_PANEL_REMOVED\n```\n", shouldFlag: false },
     { name: "lodgement canon passes", input: "Comply prepares the return; you lodge it with the DIR.", shouldFlag: false },
+    { name: "licensed food store flagged", input: "Unprepared food at licensed food stores is exempt.", shouldFlag: true },
+    { name: "Third Schedule food claim flagged", input: "These items are in the Third Schedule.", shouldFlag: true },
+    { name: "corrected food copy passes", input: "Food listed in Part III sold unprepared by a food store is exempt.", shouldFlag: false },
   ];
   const failures = [];
   for (const testCase of cases) {

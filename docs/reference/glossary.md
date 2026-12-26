@@ -24,8 +24,8 @@ The displayed label for the `AwaitingDirConfirmation` state - the return's artef
 ### Bad Debt Relief
 A provision (VAT Act s. 53(3)) allowing businesses to claim back VAT on supplies they have written off as bad debts in their accounts. CoralLedger Comply surfaces long-outstanding debts (more than 12 months) as candidates to review and write off.
 
-### Breadbasket Items
-Essential food items eligible for the reduced 5% VAT rate when sold by licensed food stores.
+### Listed Food
+Goods listed by tariff code in Part III of the Second Schedule to the VAT Act. Sold unprepared by a food store, they are exempt from 1 Apr 2026; sold by any other seller, the standard rate applies.
 
 ## C
 
@@ -56,8 +56,8 @@ Goods or services that are outside the VAT system. No VAT is charged and no inpu
 ### Filing Wizard
 The 5-step in-app flow that finalises a VAT return - Transaction Review → VAT Validation → Document Generation → **Approval** (finalisation acknowledgement + signatory capture) → Submission. See [Filing Wizard](/docs/vat-returns/filing-wizard).
 
-### Food Store License
-A licensed food store qualification for VAT purposes.
+### Food Store
+A business that meets the food store definition in section 2 of the VAT Act (a turnover test, licensed-pharmacy route, or a description prescribed by the Comptroller). There is no separate food-store licence for VAT.
 
 In current Bahamas food-safety law, food-business registration and oversight sit with the Bahamas Agricultural Health and Food Safety Authority (BAHFSA), not the Ministry of Health.
 See [Bahamas Agricultural Health and Food Safety Authority Act, 2016](http://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2016/2016-0004/2016-0004.pdf), s. 4; [Food Safety and Quality Act, 2016](https://laws.bahamas.gov.bs/cms/images/LEGISLATION/PRINCIPAL/2016/2016-0005/2016-0005_1.pdf), ss. 25-27.
