@@ -53,7 +53,7 @@ A healthy dataset should match your known business mix. Red flags to investigate
 
 - A large spike in **Exempt** transactions for a business that typically sells standard-rated goods may indicate mis-categorization.
 - Unexpectedly high **0% (Zero-Rated)** volume should correlate with documented export activity.
-- Significant **5% (Reduced Rate)** transactions should match your expected breadbasket activity; see the [VAT Categorization](/docs/transactions/categorization) page for eligible items and conditions.
+- Significant **5% (Reduced Rate)** transactions should match your expected listed-food activity; see the [VAT Categorization](/docs/transactions/categorization) page for eligible items and conditions.
 
 ### Trend Comparison
 

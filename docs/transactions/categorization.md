@@ -15,14 +15,14 @@ As of **1 Apr 2026**, The Bahamas applies these VAT categories:
 | Category | Name | Applies To |
 |------|------|------------|
 | Standard (10%) | Standard Rate | Most goods and services |
-| Reduced (5%) | Reduced Rate | Hygiene products and medications at licensed food stores (narrow scope - not a general food rate) |
+| Reduced (5%) | Reduced Rate | Items listed by tariff code in the Fourth Schedule (narrow scope - not a general food rate) |
 | Zero-Rated (0%) | Zero-Rated | Exports, inter-island shipping |
-| Exempt | VAT Exempt | Financial services, education, healthcare, **unprepared food at licensed food stores (from 1 Apr 2026)** |
+| Exempt | VAT Exempt | Financial services, education, healthcare, **listed food sold unprepared by food stores (from 1 Apr 2026)** |
 
 **Note:** Inter-island shipping remains Zero-Rated in CoralLedger Comply under [Value Added Tax Act, 2014 (as amended by the VAT (Amendment) (No. 2) Act, 2021)](https://laws.bahamas.gov.bs/), s. 9, First Schedule Part I.
 
 :::info April 2026 Change - Unprepared Food is Now Exempt
-As of **1 Apr 2026**, unprepared food sold at licensed food stores moved from a reduced/breadbasket rate to **VAT Exempt** status. This means:
+As of **1 Apr 2026**, food listed in Part III of the Second Schedule and sold unprepared by a food store is **VAT Exempt**; the same items from any other seller are standard-rated. This means:
 - **No VAT is charged** on the sale
 - **No input tax credits** can be claimed on related purchases (unlike Zero-Rated supplies)
 
