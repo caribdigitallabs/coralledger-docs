@@ -59,7 +59,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'VAT Returns',
-        description: 'Generate, validate, and submit VAT returns',
+        description: 'Prepare, check and approve VAT returns with CoralLedger Comply',
       },
       items: [
         'vat-returns/index',
@@ -94,7 +94,7 @@ const sidebars: SidebarsConfig = {
       link: {
         type: 'generated-index',
         title: 'Section 32 Attestation Pathway',
-        description: 'Formal attestation process for VAT return submissions under Section 32 of the Bahamas VAT Act',
+        description: 'The steps a person completes before approving a VAT return',
       },
       items: [
         'attestation/index',
