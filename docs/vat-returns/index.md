@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
 title: VAT Returns Overview
-description: Generate and submit VAT returns with CoralLedger Comply
+description: Prepare, check and approve VAT returns with CoralLedger Comply
 ---
 
 # VAT Returns

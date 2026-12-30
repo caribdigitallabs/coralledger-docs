@@ -1,10 +1,10 @@
 ---
 sidebar_position: 6
-title: Submit VAT Return
-description: Submit your VAT return to the Comptroller
+title: Lodge your VAT return
+description: Lodge your return on the Department of Inland Revenue's online portal, then record it in CoralLedger Comply
 ---
 
-# Submit VAT Return
+# Lodge your VAT return
 
 After generating your VAT return, submit it to the Department of Inland Revenue.
 

@@ -24,7 +24,7 @@ Compliance scoring incorporates timeliness signals and helps users detect repeat
 
 ## Customer responsibility
 
-You remain responsible for submitting through official DIR channels and making payment by the legal deadline. Comply does not file on your behalf with government systems by default; integration with DIR submission endpoints is an explicit opt-in configuration.
+You lodge the return and pay the tax yourself, on the Department of Inland Revenue's online portal, by the deadline. CoralLedger Comply does not lodge returns or make payments, and it is not connected to the Department's systems.
 
 Your team must maintain internal calendars, approval workflows, and payment authorization controls to ensure operational readiness before each due date.
 
